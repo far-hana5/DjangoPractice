@@ -8,6 +8,8 @@ from .import views
 urlpatterns = [
     
     path('mac/',views.machine_learning),
+    path('knn/',views.KNN),
+    path('svm/',views.SVM),
     
    
 ]
